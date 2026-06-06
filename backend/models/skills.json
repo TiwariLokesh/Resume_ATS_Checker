@@ -1,0 +1,100 @@
+{
+  "programming_languages": [
+    "python", "java", "javascript", "typescript", "c", "c++", "c#", "go", "golang", "rust",
+    "ruby", "php", "swift", "kotlin", "scala", "r", "matlab", "perl", "haskell", "elixir",
+    "clojure", "lua", "dart", "groovy", "fortran", "cobol", "assembly", "vba", "objective-c",
+    "shell", "bash", "powershell", "solidity", "julia", "f#", "erlang", "ocaml"
+  ],
+  "web_frameworks": [
+    "react", "angular", "vue", "nextjs", "nuxtjs", "svelte", "gatsby", "express", "fastapi",
+    "django", "flask", "spring", "spring boot", "laravel", "rails", "ruby on rails",
+    "asp.net", "nestjs", "koa", "hapi", "fastify", "strapi", "remix", "astro",
+    "ember", "backbone", "jquery", "bootstrap", "tailwindcss", "material-ui", "chakra-ui",
+    "ant design", "styled-components", "sass", "less", "webpack", "vite", "rollup", "parcel"
+  ],
+  "databases": [
+    "mysql", "postgresql", "sqlite", "mongodb", "redis", "cassandra", "elasticsearch",
+    "oracle", "sql server", "mssql", "dynamodb", "firebase", "supabase", "mariadb",
+    "couchdb", "neo4j", "influxdb", "cockroachdb", "planetscale", "tidb", "snowflake",
+    "bigquery", "redshift", "clickhouse", "hbase", "memcached", "etcd"
+  ],
+  "cloud_platforms": [
+    "aws", "amazon web services", "azure", "microsoft azure", "gcp", "google cloud",
+    "heroku", "digitalocean", "linode", "vultr", "ibm cloud", "oracle cloud",
+    "ec2", "s3", "lambda", "ecs", "eks", "cloudformation", "terraform", "ansible",
+    "puppet", "chef", "kubernetes", "k8s", "docker", "helm", "istio", "prometheus",
+    "grafana", "datadog", "newrelic", "cloudwatch", "azure devops", "github actions",
+    "gitlab ci", "jenkins", "circleci", "travis ci", "argocd", "flux"
+  ],
+  "machine_learning": [
+    "machine learning", "deep learning", "neural networks", "tensorflow", "pytorch", "keras",
+    "scikit-learn", "sklearn", "xgboost", "lightgbm", "catboost", "opencv", "pillow",
+    "hugging face", "transformers", "bert", "gpt", "llm", "nlp", "natural language processing",
+    "computer vision", "reinforcement learning", "regression", "classification", "clustering",
+    "random forest", "svm", "support vector machine", "gradient boosting", "pca",
+    "dimensionality reduction", "feature engineering", "model deployment", "mlflow",
+    "wandb", "weights and biases", "ray", "spark mllib", "h2o", "automl",
+    "generative ai", "diffusion models", "stable diffusion", "langchain", "llamaindex",
+    "rag", "retrieval augmented generation", "vector databases", "pinecone", "weaviate",
+    "qdrant", "chroma", "faiss", "embeddings", "fine-tuning", "transfer learning"
+  ],
+  "data_engineering": [
+    "sql", "pandas", "numpy", "spark", "apache spark", "hadoop", "kafka", "airflow",
+    "apache airflow", "dbt", "etl", "data pipeline", "data warehouse", "data lake",
+    "databricks", "pyspark", "flink", "apache flink", "nifi", "apache nifi",
+    "luigi", "prefect", "dagster", "great expectations", "dvc", "feast"
+  ],
+  "data_visualization": [
+    "tableau", "power bi", "powerbi", "looker", "qlik", "d3.js", "plotly", "matplotlib",
+    "seaborn", "bokeh", "altair", "superset", "metabase", "grafana", "kibana",
+    "recharts", "chart.js", "highcharts", "echarts"
+  ],
+  "devops": [
+    "docker", "kubernetes", "k8s", "helm", "ci/cd", "devops", "devsecops", "gitops",
+    "jenkins", "gitlab", "github actions", "circleci", "travis ci", "argocd", "flux",
+    "terraform", "ansible", "puppet", "chef", "vagrant", "packer", "consul",
+    "vault", "nginx", "apache", "haproxy", "istio", "envoy", "linkerd",
+    "prometheus", "grafana", "elk stack", "elasticsearch", "logstash", "kibana",
+    "datadog", "newrelic", "splunk", "jaeger", "zipkin", "opentelemetry"
+  ],
+  "soft_skills": [
+    "leadership", "communication", "teamwork", "problem solving", "critical thinking",
+    "time management", "project management", "agile", "scrum", "kanban", "jira",
+    "confluence", "slack", "presentation", "mentoring", "coaching", "collaboration",
+    "adaptability", "creativity", "attention to detail", "analytical thinking",
+    "strategic thinking", "decision making", "negotiation", "conflict resolution"
+  ],
+  "security": [
+    "cybersecurity", "information security", "penetration testing", "ethical hacking",
+    "owasp", "sast", "dast", "soc", "siem", "ids", "ips", "firewall", "vpn",
+    "encryption", "ssl", "tls", "oauth", "jwt", "saml", "ldap", "active directory",
+    "zero trust", "nist", "iso 27001", "gdpr", "hipaa", "pci dss", "sox"
+  ],
+  "mobile": [
+    "android", "ios", "react native", "flutter", "xamarin", "ionic", "cordova",
+    "swift", "kotlin", "objective-c", "mobile development", "app development",
+    "play store", "app store", "firebase", "push notifications"
+  ],
+  "testing": [
+    "unit testing", "integration testing", "e2e testing", "pytest", "jest", "mocha",
+    "jasmine", "cypress", "selenium", "playwright", "puppeteer", "junit", "testng",
+    "mockito", "storybook", "postman", "insomnia", "tdd", "bdd", "qe", "qa"
+  ],
+  "api": [
+    "rest", "restful", "graphql", "grpc", "soap", "api", "microservices", "websocket",
+    "webhook", "openapi", "swagger", "api gateway", "service mesh", "event driven",
+    "message queue", "rabbitmq", "celery", "sqs", "pubsub", "kafka"
+  ],
+  "education_keywords": [
+    "bachelor", "master", "phd", "bsc", "msc", "b.tech", "m.tech", "be", "me",
+    "computer science", "information technology", "software engineering", "data science",
+    "mathematics", "statistics", "electrical engineering", "mechanical engineering",
+    "mba", "bba", "certification", "certified", "degree", "diploma", "associate"
+  ],
+  "certifications": [
+    "aws certified", "azure certified", "gcp certified", "google certified", "cissp",
+    "cism", "ceh", "oscp", "pmp", "prince2", "scrum master", "csm", "pscm",
+    "tensorflow certified", "pytorch certified", "databricks certified",
+    "tableau certified", "salesforce certified", "servicenow certified"
+  ]
+}

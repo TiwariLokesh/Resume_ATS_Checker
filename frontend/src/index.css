@@ -1,0 +1,216 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Base Styles ────────────────────────────────────────────────── */
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-900 text-slate-100 font-sans antialiased;
+    background: #030712;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-800;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-brand-600 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-brand-500;
+  }
+}
+
+/* ── Component Utilities ─────────────────────────────────────────── */
+@layer components {
+  /* Cards */
+  .card {
+    @apply bg-slate-800/60 backdrop-blur-sm border border-slate-700/50 rounded-2xl;
+  }
+
+  .card-glow {
+    @apply card;
+    box-shadow: 0 0 0 1px rgba(99, 102, 241, 0.1), 0 4px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply px-6 py-3 bg-brand-600 hover:bg-brand-500 text-white font-semibold rounded-xl 
+           transition-all duration-200 flex items-center gap-2 
+           shadow-lg shadow-brand-900/50 hover:shadow-brand-600/30
+           active:scale-95;
+  }
+
+  .btn-secondary {
+    @apply px-6 py-3 bg-slate-700 hover:bg-slate-600 text-slate-100 font-semibold rounded-xl 
+           transition-all duration-200 flex items-center gap-2 border border-slate-600;
+  }
+
+  .btn-ghost {
+    @apply px-4 py-2 text-slate-400 hover:text-slate-100 hover:bg-slate-700/50 
+           rounded-xl transition-all duration-200;
+  }
+
+  /* Input */
+  .input-field {
+    @apply w-full bg-slate-800/50 border border-slate-700 rounded-xl px-4 py-3
+           text-slate-100 placeholder-slate-500
+           focus:outline-none focus:ring-2 focus:ring-brand-500 focus:border-transparent
+           transition-all duration-200;
+  }
+
+  /* Badge */
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-green {
+    @apply badge bg-emerald-500/20 text-emerald-400 border border-emerald-500/30;
+  }
+
+  .badge-red {
+    @apply badge bg-red-500/20 text-red-400 border border-red-500/30;
+  }
+
+  .badge-yellow {
+    @apply badge bg-amber-500/20 text-amber-400 border border-amber-500/30;
+  }
+
+  .badge-blue {
+    @apply badge bg-blue-500/20 text-blue-400 border border-blue-500/30;
+  }
+
+  .badge-purple {
+    @apply badge bg-brand-500/20 text-brand-400 border border-brand-500/30;
+  }
+
+  /* Score Display */
+  .score-ring {
+    @apply flex items-center justify-center rounded-full font-black;
+  }
+
+  /* Section Title */
+  .section-title {
+    @apply text-lg font-bold text-slate-100 flex items-center gap-2;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #818ef9 0%, #34d399 100%);
+  }
+
+  .gradient-text-brand {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, #6366f1 0%, #818ef9 100%);
+  }
+}
+
+/* ── Animations ──────────────────────────────────────────────────── */
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s linear infinite;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+    background-size: 200% 100%;
+  }
+
+  .glass {
+    background: rgba(15, 23, 42, 0.7);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(99, 102, 241, 0.15);
+  }
+
+  .glass-light {
+    background: rgba(30, 41, 59, 0.5);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(100, 116, 139, 0.2);
+  }
+}
+
+/* ── Keyframes ───────────────────────────────────────────────────── */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ── Progress Bar Styles ─────────────────────────────────────────── */
+.progress-bar-track {
+  @apply h-2.5 bg-slate-700 rounded-full overflow-hidden;
+}
+
+.progress-bar-fill {
+  @apply h-full rounded-full transition-all duration-1000 ease-out;
+}
+
+/* ── Skeleton Loading ─────────────────────────────────────────────── */
+.skeleton {
+  @apply bg-slate-700 rounded animate-pulse;
+}
+
+/* ── Sidebar Specific ─────────────────────────────────────────────── */
+.sidebar-item {
+  @apply flex items-center gap-3 px-4 py-3 rounded-xl text-slate-400 
+         hover:text-slate-100 hover:bg-slate-700/50 transition-all duration-200 cursor-pointer;
+}
+
+.sidebar-item.active {
+  @apply bg-brand-600/20 text-brand-400 border border-brand-500/30;
+}
+
+/* ── Upload Zone ─────────────────────────────────────────────────── */
+.upload-zone {
+  @apply border-2 border-dashed border-slate-600 rounded-2xl p-8 text-center
+         hover:border-brand-500 hover:bg-brand-600/5 
+         transition-all duration-300 cursor-pointer;
+}
+
+.upload-zone.active {
+  @apply border-brand-500 bg-brand-600/10;
+}
+
+/* ── Tooltip ─────────────────────────────────────────────────────── */
+.tooltip {
+  @apply absolute z-50 px-3 py-1.5 bg-slate-700 text-slate-100 text-xs rounded-lg
+         shadow-xl border border-slate-600 pointer-events-none whitespace-nowrap;
+}
+
+/* ── Recharts Overrides ──────────────────────────────────────────── */
+.recharts-tooltip-wrapper {
+  outline: none !important;
+}
+
+.recharts-default-tooltip {
+  @apply !bg-slate-800 !border-slate-700 !rounded-xl !text-slate-100;
+}
+
+.recharts-tooltip-label {
+  @apply !text-slate-300 !font-semibold;
+}
